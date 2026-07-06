@@ -1,0 +1,3 @@
+qgnn_test_acc=1.0000
+degree_only_baseline=0.4167
+degree_plus_edges_baseline=0.4167
